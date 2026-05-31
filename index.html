@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth lenis lenis-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Dental | Your Smile. Reimagined.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#2563EB', dark: '#0a0a0a' }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+    
+    <script async src="https://unpkg.com/es-module-shims@1.6.3/dist/es-module-shims.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.150.1/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.150.1/examples/jsm/"
+        }
+      }
+    </script>
+</head>
+<body class="bg-dark text-white font-['Inter'] overflow-x-hidden antialiased">
+
+    <div id="canvas-container" class="fixed top-0 left-0 w-full h-full -z-10"></div>
+
+    <nav class="fixed w-full z-50 glass-panel border-b border-white/10 px-4 md:px-6 py-3 md:py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center gap-4">
+            
+            <a href="#" class="text-lg md:text-xl font-bold tracking-wider whitespace-nowrap">
+                LUMINA<span class="text-primary">DENTAL</span>
+            </a>
+
+            <div class="hidden md:flex space-x-8 text-sm">
+                <a href="#services" class="hover:text-primary transition-colors">Services</a>
+                <a href="#ai-assistant" class="hover:text-primary transition-colors">AI Receptionist</a>
+                <a href="#booking" class="hover:text-primary transition-colors">Book Now</a>
+            </div>
+
+            <button class="hidden md:block bg-primary hover:bg-blue-700 text-white px-6 py-2 rounded-full text-sm font-semibold transition-all shadow-[0_0_15px_rgba(37,99,235,0.5)]">
+                Client Portal
+            </button>
+
+            <button class="block md:hidden text-gray-300 hover:text-white p-1">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+            
+        </div>
+    </nav>
+
+    <section id="hero" class="relative h-screen flex items-center justify-center pt-20">
+        <div class="text-center z-10 px-4 mt-32 md:mt-0 max-w-4xl hero-content">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-panel border border-primary/30 mb-6 text-sm text-primary animate-pulse">
+                <span class="w-2 h-2 rounded-full bg-primary"></span>
+                ✓ AI Receptionist Available 24/7
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">Your Smile. <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-300">Reimagined.</span></h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-10">24/7 AI Receptionist • Online Booking • Premium Dental Care</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#booking" class="bg-primary hover:bg-blue-700 text-white px-8 py-4 rounded-full font-semibold transition-all shadow-[0_0_20px_rgba(37,99,235,0.4)]">Book Appointment</a>
+                <a href="#" class="glass-panel hover:bg-white/10 border border-white/20 text-white px-8 py-4 rounded-full font-semibold transition-all flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.441-1.273.6-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824z"/></svg>
+                    WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 border-y border-white/10 glass-panel relative z-10">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div><h3 class="text-4xl font-bold text-primary stat-counter" data-target="5000">0</h3><p class="text-sm text-gray-400 mt-2">Patients</p></div>
+            <div><h3 class="text-4xl font-bold text-primary stat-counter" data-target="15">0</h3><p class="text-sm text-gray-400 mt-2">Years Experience</p></div>
+            <div><h3 class="text-4xl font-bold text-primary">4.9★</h3><p class="text-sm text-gray-400 mt-2">Rating</p></div>
+            <div><h3 class="text-4xl font-bold text-primary stat-counter" data-target="98">0</h3><p class="text-sm text-gray-400 mt-2">% Satisfaction</p></div>
+        </div>
+    </section>
+
+    <section id="ai-assistant" class="py-32 relative z-10 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16">
+            <div class="w-full md:w-1/2 gs-reveal">
+                <h2 class="text-4xl font-bold mb-6">Meet Your New <span class="text-primary">AI Receptionist</span></h2>
+                <p class="text-gray-400 mb-8 text-lg">Automate bookings, answer common questions, and provide 24/7 support to your patients without lifting a finger.</p>
+                <div class="flex flex-wrap gap-3">
+                    <span class="glass-panel px-4 py-2 rounded-full text-sm">"Do you offer root canals?"</span>
+                    <span class="glass-panel px-4 py-2 rounded-full text-sm">"How much do braces cost?"</span>
+                    <span class="glass-panel px-4 py-2 rounded-full text-sm">"Can I book online?"</span>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 gs-reveal">
+                <div class="glass-panel p-6 rounded-2xl border border-primary/20 shadow-[0_0_30px_rgba(37,99,235,0.15)] relative">
+                    <div class="flex items-center gap-4 border-b border-white/10 pb-4 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center shadow-[0_0_10px_rgba(37,99,235,0.8)]">AI</div>
+                        <div>
+                            <h4 class="font-bold">Lumina Assistant</h4>
+                            <p class="text-xs text-green-400">Online</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4 mb-4 h-48 overflow-y-auto">
+                        <div class="flex gap-3">
+                            <div class="bg-white/10 p-3 rounded-tr-xl rounded-br-xl rounded-bl-xl text-sm max-w-[80%]">Hello! How can I help you with your dental care today?</div>
+                        </div>
+                        <div class="flex gap-3 justify-end">
+                            <div class="bg-primary p-3 rounded-tl-xl rounded-br-xl rounded-bl-xl text-sm max-w-[80%]">I need to book a cleaning.</div>
+                        </div>
+                        <div class="flex gap-3" id="typing-indicator">
+                            <div class="bg-white/10 p-3 rounded-tr-xl rounded-br-xl rounded-bl-xl text-sm flex gap-1 items-center">
+                                <div class="w-2 h-2 bg-gray-400 rounded-full animate-bounce"></div>
+                                <div class="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style="animation-delay: 0.1s"></div>
+                                <div class="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style="animation-delay: 0.2s"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <input type="text" placeholder="Type a message..." class="w-full bg-dark/50 border border-white/10 rounded-full px-4 py-3 text-sm focus:outline-none focus:border-primary">
+                        <button class="absolute right-2 top-2 bg-primary p-1.5 rounded-full"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 relative z-10 px-6 bg-dark/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16">Premium <span class="text-primary">Services</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="service-card glass-panel p-8 rounded-2xl border border-white/10 hover:border-primary/50 transition-all duration-300 group cursor-pointer gs-reveal">
+                    <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform text-primary text-xl">🦷</div>
+                    <h3 class="text-xl font-bold mb-3">Teeth Cleaning</h3>
+                    <p class="text-gray-400 text-sm">Advanced ultrasonic scaling and polishing for a radiant smile.</p>
+                </div>
+                <div class="service-card glass-panel p-8 rounded-2xl border border-white/10 hover:border-primary/50 transition-all duration-300 group cursor-pointer gs-reveal" style="transition-delay: 100ms;">
+                    <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform text-primary text-xl">⚡</div>
+                    <h3 class="text-xl font-bold mb-3">Root Canal</h3>
+                    <p class="text-gray-400 text-sm">Painless micro-endodontics using state-of-the-art AI imaging.</p>
+                </div>
+                <div class="service-card glass-panel p-8 rounded-2xl border border-white/10 hover:border-primary/50 transition-all duration-300 group cursor-pointer gs-reveal" style="transition-delay: 200ms;">
+                    <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform text-primary text-xl">🔩</div>
+                    <h3 class="text-xl font-bold mb-3">Dental Implants</h3>
+                    <p class="text-gray-400 text-sm">Permanent, natural-looking tooth replacements with 3D guided surgery.</p>
+                </div>
+                <div class="service-card glass-panel p-8 rounded-2xl border border-white/10 hover:border-primary/50 transition-all duration-300 group cursor-pointer gs-reveal">
+                    <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform text-primary text-xl">✨</div>
+                    <h3 class="text-xl font-bold mb-3">Cosmetic Dentistry</h3>
+                    <p class="text-gray-400 text-sm">Veneers, whitening, and complete smile makeovers.</p>
+                </div>
+                <div class="service-card glass-panel p-8 rounded-2xl border border-white/10 hover:border-primary/50 transition-all duration-300 group cursor-pointer gs-reveal" style="transition-delay: 100ms;">
+                    <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform text-primary text-xl">🪥</div>
+                    <h3 class="text-xl font-bold mb-3">Braces & Aligners</h3>
+                    <p class="text-gray-400 text-sm">Invisible aligners customized with our AI dental mapping tech.</p>
+                </div>
+                <div class="service-card glass-panel p-8 rounded-2xl border border-white/10 hover:border-primary/50 transition-all duration-300 group cursor-pointer gs-reveal" style="transition-delay: 200ms;">
+                    <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform text-primary text-xl">🚨</div>
+                    <h3 class="text-xl font-bold mb-3">Emergency Care</h3>
+                    <p class="text-gray-400 text-sm">Immediate attention for pain relief and urgent dental traumas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 relative z-10 px-6">
+        <div class="max-w-4xl mx-auto text-center gs-reveal">
+            <h2 class="text-4xl font-bold mb-10">Real <span class="text-primary">Transformations</span></h2>
+            <div class="relative w-full aspect-video rounded-2xl overflow-hidden glass-panel border border-white/20 select-none">
+                <div class="absolute inset-0 bg-gray-800 flex items-center justify-center text-gray-500">After Image (Put before.jpg/after.jpg in images/)</div>
+                <img src="images/after.jpg" class="absolute inset-0 w-full h-full object-cover" alt="After">
+                <div id="before-image-container" class="absolute inset-0 w-1/2 overflow-hidden border-r-2 border-primary">
+                    <div class="absolute inset-0 bg-gray-700 w-[200%] h-full flex items-center text-gray-500 pl-10">Before Image</div>
+                    <img src="images/before.jpg" class="absolute inset-0 w-[200%] max-w-none h-full object-cover" alt="Before">
+                </div>
+                <input type="range" min="0" max="100" value="50" id="compare-slider" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-10">
+                <div id="slider-handle" class="absolute top-1/2 left-1/2 w-8 h-8 -ml-4 -mt-4 bg-primary rounded-full flex items-center justify-center shadow-lg pointer-events-none text-white z-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path></svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-20 relative z-10 px-6 bg-dark/90">
+        <div class="max-w-5xl mx-auto glass-panel p-8 md:p-12 rounded-3xl border border-white/10 gs-reveal shadow-[0_0_40px_rgba(0,0,0,0.5)]">
+            <h2 class="text-3xl font-bold mb-2">Book Your Visit</h2>
+            <p class="text-gray-400 mb-8">Experience the future of dentistry.</p>
+            
+            <form id="booking-form" class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Full Name</label>
+                        <input type="text" class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition-colors text-white" required>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Phone Number</label>
+                        <input type="tel" class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition-colors text-white" required>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Select Treatment</label>
+                        <select class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition-colors text-white appearance-none">
+                            <option value="consultation">General Consultation</option>
+                            <option value="cleaning">Teeth Cleaning</option>
+                            <option value="cosmetic">Cosmetic Dentistry</option>
+                            <option value="emergency">Emergency Care</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Preferred Date</label>
+                        <input type="date" class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition-colors text-white [color-scheme:dark]">
+                    </div>
+                </div>
+                <button type="submit" class="w-full bg-primary hover:bg-blue-600 text-white font-bold py-4 rounded-xl transition-all hover:shadow-[0_0_20px_rgba(37,99,235,0.4)] mt-4">
+                    Confirm Appointment
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <div id="notification-container" class="fixed bottom-6 left-6 z-50 flex flex-col gap-3 pointer-events-none"></div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

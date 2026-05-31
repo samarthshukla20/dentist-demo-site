@@ -20,7 +20,7 @@ html.lenis, html.lenis body {
 
 html, body {
     overflow-x: hidden;
-    touch-action: pan-y; /* Allows vertical scrolling, kills accidental zooming/panning */
+    touch-action: pan-y; /* Allows vertical scrolling, kills accidental zooming */
 }
 
 /* Glassmorphism Utilities */
